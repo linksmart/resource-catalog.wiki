@@ -7,7 +7,7 @@ The default configuration file (provided in the binary distribution) is located 
 
 **RC config file**
 
-```
+```json
 {
     "description": "string",
     "dnssdEnabled": "bool",
