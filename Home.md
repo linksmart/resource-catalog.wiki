@@ -21,7 +21,7 @@ Because the Resource Catalog API is very lightweight, we consider different impl
 
   
 
-For more details on the data format and the API, please refer to the [Resource Catalog API](https://linksmart.eu/swagger-ui/dist/?url=https://raw.githubusercontent.com/linksmart/resource-catalog/master/apidoc/rc-api-swagger.json).
+For more details on the data format and the API, please refer to the [Resource Catalog API](https://linksmart.github.io/swagger-ui/dist/?url=https://raw.githubusercontent.com/linksmart/resource-catalog/master/apidoc/rc-api-swagger.json).
 
 ## Getting Started
 
