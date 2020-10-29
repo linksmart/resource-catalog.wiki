@@ -25,7 +25,7 @@ add following maven artifact into your project:
 </dependency>
 ```
 In case, Maven is not a preferred build environment then resource-catalog-client jar can be downloaded from  [LinkSmart repository](https://github.com/linksmart/resource-catalog/), to configure into build path of the application.
-Set URL of the catalog service by calling following static method of  ResourceCatalog  class:
+Set URL of the catalog service by calling the following static method of  ResourceCatalog  class:
 `ResourceCatalog.setURL("http://hostname:port/base_path");`
 use  DeviceBuilder  utility class to create  Registration  object to add into resource catalog:
 -   create registration object from a json file
@@ -33,7 +33,7 @@ use  DeviceBuilder  utility class to create  Registration  object to add into re
 -   create a device registration for device connectorID & device name with one resource of protocol type REST
 `Registration registration = DeviceBuilder.createRegistration(String deviceConnectorID, String deviceName, String resourceName, String URL)`
 
-Alternatively, the  Registration  instance can be instantiated and populated directly for required configuration and data values.
+Alternatively, the  Registration instance can be instantiated and populated directly for required configuration and data values.
 
 ### to add a device registration:
 ```
