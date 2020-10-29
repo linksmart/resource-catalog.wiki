@@ -10,7 +10,7 @@ The base URL of the API is configurable and defaults to  `/rc.` Additional detai
 ## Use Cases
 
 1.  **Registering and updating Devices and Resources**  
-    Main use case for  [Device Connectors](https://docs.linksmart.eu/pages/viewpage.action?pageId=2130036), implemented via  `/rc/devices`  CRUD.
+    Main use case for  Device Connectors, implemented via  `/rc/devices`  CRUD.
     
 2.  **Browsing the Resource Catalog entries**  
     Use case for applications and services, implemented using  `/devices`  and  `/resources`
@@ -64,9 +64,9 @@ Resources can be exposed through different protocols, and below are conventions 
 ## TTL
 
 Devices registered in the Resource Catalog can be provided a TTL (time to live) and if not updated within that TTL will expire: information about the Devices and all of their Resources will be removed from the Resource Catalog.  
-Devices with configured TTL have additional  `expires`  field that indicate the expiration timestamp.
+Devices with configured TTL have an additional  `expires` field that indicate the expiration timestamp.
 
-Local Resource Catalogs that can be optionally exposed by  [Device Connectors](https://docs.linksmart.eu/pages/viewpage.action?pageId=2130036)  and contain the devices and resources they expose to the outer world typically don't have TTL specified.
+Local Resource Catalogs that can be optionally exposed by  Device Connectors and contain the devices and resources they expose to the outer world typically don't have TTL specified.
 
   
 
