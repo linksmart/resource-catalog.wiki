@@ -1,6 +1,6 @@
 LinkSmart Resource Catalog provides a registry of available IoT devices and the resources they expose.
 
-It exposes a simple [JSON-based RESTful API](https://docs.linksmart.eu/display/RC/API+Description), which is intended to be used by:
+It exposes a simple [JSON-based RESTful API](https://github.com/linksmart/resource-catalog/wiki/API-Description), which is intended to be used by:
 
 1.  Device_Connectors to register the available devices and their resources
 2.  Applications to discover these devices and learn how to talk to them
